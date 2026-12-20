@@ -20,6 +20,21 @@
 | 엔진 / 언어 | Unity 2022.3.62f1 / C# |
 | 기본 화면 설정 | 1920 × 1080, 16:9 |
 
+## 👤 조상열 담당 부분
+
+> 이 저장소는 팀 원본 저장소 [SungJieundev/2025AIGameJam](https://github.com/SungJieundev/2025AIGameJam)을 포크한 것입니다.
+> 팀 구성: 5인 (기획 1, 아트 2, 개발 2) · 포트폴리오: [chosangyeol.github.io](https://chosangyeol.github.io/mechaheroes.html)
+
+인게임 전투와 게임 진행을 맡아, 게임 스크립트의 약 58%를 작성했습니다.
+
+| 영역 | 담당 내용 | 주요 파일 |
+| --- | --- | --- |
+| 유닛 | 생성·행군·공격·사망 상태 머신, 타깃 탐색 | `UnitBase`, `StateMachine`, `State_*` |
+| 공격 | 근거리·원거리 × 단일·범위 공격과 프로토콜 메카 공격 (전략 패턴 + 팩토리), 투사체 | `IAttackBehaviour`, `Projectile` |
+| 게임 진행 | 골드 수입·강화, 아군 공격력 강화, 프로토콜 게이지, 기지 체력과 승패 | `GameManager`, `GameTarget`, `UnitStat` |
+| 스폰 | 메카 구매와 생산 대기시간, 적 웨이브 | `TowerSpawner`, `EnemySpawner` |
+| 화면 | 인게임 UI, 생산 버튼, 드래그 카메라, 스테이지 1 구성 | `InGameUI`, `TowerButtonUI`, `CameraMoving` |
+
 ## 💾 다운로드
 
 소스 ZIP을 내려받아 압축을 푼 뒤, [Unity 에디터 실행 방법](#unity-에디터에서-실행)에 따라 프로젝트를 열 수 있습니다. [소스 ZIP 다운로드](https://github.com/SungJieundev/2025AIGameJam/archive/refs/heads/main.zip)
