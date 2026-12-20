@@ -37,7 +37,7 @@
 
 ## 💾 다운로드
 
-소스 ZIP을 내려받아 압축을 푼 뒤, [Unity 에디터 실행 방법](#unity-에디터에서-실행)에 따라 프로젝트를 열 수 있습니다. [소스 ZIP 다운로드](https://github.com/Chosangyeol/2025AIGameJam/archive/refs/heads/main.zip)
+소스 ZIP을 내려받아 압축을 푼 뒤, [Unity 에디터 실행 방법](#unity-에디터에서-실행)에 따라 프로젝트를 열 수 있습니다. [소스 ZIP 다운로드](https://github.com/Chosangyeol/Mecha-Heroes/archive/refs/heads/main.zip)
 
 ## 🏆 수상
 
@@ -79,7 +79,7 @@
 1. 소스 ZIP을 내려받아 압축을 풀거나, 아래 명령으로 저장소를 복제합니다.
 
    ```bash
-   git clone https://github.com/Chosangyeol/2025AIGameJam.git
+   git clone https://github.com/Chosangyeol/Mecha-Heroes.git
    ```
 
 2. Unity Hub에서 **Unity 2022.3.62f1**을 설치합니다. 저장소 안에서 `Assets`, `Packages`, `ProjectSettings`가 들어 있는 `2025AIGameJam` 하위 폴더를 프로젝트로 추가합니다.
