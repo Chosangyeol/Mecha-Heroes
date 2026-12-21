@@ -25,7 +25,7 @@
 > 이 저장소는 팀 원본 저장소 [SungJieundev/2025AIGameJam](https://github.com/SungJieundev/2025AIGameJam)을 포크한 것입니다.
 > 팀 구성: 5인 (기획 1, 아트 2, 개발 2) · 포트폴리오: [chosangyeol.github.io](https://chosangyeol.github.io/mechaheroes.html)
 
-인게임 전투와 게임 진행을 맡아, 게임 스크립트의 약 58%를 작성했습니다.
+인게임 전투와 게임 진행을 맡았습니다.
 
 | 영역 | 담당 내용 | 주요 파일 |
 | --- | --- | --- |
